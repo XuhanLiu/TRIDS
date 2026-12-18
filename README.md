@@ -8,6 +8,8 @@ Please see the LICENSE file for the license terms for the software. Basically it
 
    [Xuhan Liu](mailto:xuhan.liu@xtalpi.com) (First Author): xuhan.liu@xtalpi.com 
 
+   [Yue Xue](mailto:yue_xue@chromatintech.com) (Author for Wet Experiment): yue_xue@chromatintech.com
+
    [Hong Zhang](mailto:zhangh@pku.edu.cn) (Correspondent Author): zhangh@pku.edu.cn 
 
 
@@ -284,6 +286,7 @@ Options:
 3. Changping Laboratory
 4. Peking University
 5. XtalPi Technologies Co., Ltd
+6. Chromatin (Beijing) Technology Co.,Ltd.
 
 
 ## References
